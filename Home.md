@@ -20,7 +20,9 @@ Goals
       Player mengumpulkan coin dengan estimasi waktu tertentu yang mana makin cepat jika stage makin tinggi
 
 Asset
-_Doc Utility Player_
-tema Hutan!!!
+* Asset Unity Store
+* tema Hutan!!!
+
+
 
 
