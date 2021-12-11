@@ -7,11 +7,11 @@ Mas Bram adalah seorang mahasiswa jurusan Ilmu Komputer dan dia sedang menempuh 
 
 Rules:
 ->
-Player mengumpulkan koin/cuan dengan jumlah tertentu yang sudah di tentukan di setiap stagenya.
-PLayer membaca pesan yang ditampilkan di setiap stage oleh NFT.
-Player mengumpulkan coin dengan estimasi waktu tertentu yang mana makin cepat jika stage makin tinggi.
-Stage 1 -> Player mengumpulkan 20 coin untuk lanjut ke stage berikutnya dengan berlari dan melompat menghindari monster.
-Stage 2 -> Player mengumpulkan 25 coin untuk lanjut ke stage berikutnya dengan berlari dan melompat menghindari monster.
+* Player mengumpulkan koin/cuan dengan jumlah tertentu yang sudah di tentukan di setiap stagenya.
+* PLayer membaca pesan yang ditampilkan di setiap stage oleh NFT.
+* Player mengumpulkan coin dengan estimasi waktu tertentu yang mana makin cepat jika stage makin tinggi.
+* Stage 1 -> Player mengumpulkan 20 coin untuk lanjut ke stage berikutnya dengan berlari dan melompat menghindari monster.
+* Stage 2 -> Player mengumpulkan 25 coin untuk lanjut ke stage berikutnya dengan berlari dan melompat menghindari monster.
 
 Goals
 
@@ -20,7 +20,7 @@ Goals
       Player mengumpulkan coin dengan estimasi waktu tertentu yang mana makin cepat jika stage makin tinggi
 
 Asset
-Doc Utility Player
+_Doc Utility Player_
 tema Hutan!!!
 
 
